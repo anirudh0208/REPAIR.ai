@@ -1,0 +1,117 @@
+# ========================================
+# REPAIR.ai - .gitignore
+# ========================================
+
+# ================ Dependencies ================
+node_modules/
+.pnp
+.pnp.js
+.yarn/
+
+# ================ Build Output ================
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# ================ Environment Variables ================
+# CRITICAL: Never commit .env files with real API keys!
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# ================ Database & Cache ================
+*.db
+*.sqlite
+*.sqlite3
+.cache/
+*.cache
+
+# ================ IDE & Editor ================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# ================ OS Generated ================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ================ Logs ================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+logs/
+broken-build.log
+
+# ================ Test & Coverage ================
+coverage/
+.nyc_output/
+*.lcov
+.vitest/
+
+# ================ Temporary Files ================
+.sandbox/
+temp/
+tmp/
+*.tmp
+*.temp
+*.bak
+
+# ================ REPAIR.ai Specific ================
+# Backup files created during repair operations
+*.backup
+*.orig
+
+# Memory database files
+repair-memory.db
+memory.db
+
+# Demo examples (keep only broken-app and broken-app-backup for demo)
+examples/github-demo/
+examples/inventory-service/
+examples/inventory-service-backup/
+examples/payment-service/
+examples/payment-service-backup/
+examples/judge-demo/
+
+# ================ Package Manager Locks ================
+# Keep package-lock.json for reproducible builds
+
+# ================ Misc ================
+*.pid
+*.seed
+*.pid.lock
+.eslintcache
+.stylelintcache
+.prettierignore
+
+# ================ Debug ================
+.debug/
+debug.log
+
+# ================ Batch files (Windows specific) ================
+# Keep reset-demo.bat but exclude others
+break-github-demo.bat
+demo-github.bat
+reset-demo-advanced.bat
+reset-demo-complex.bat
+reset-judge-demo.bat

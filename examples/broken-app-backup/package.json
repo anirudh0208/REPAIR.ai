@@ -1,0 +1,20 @@
+{
+    "name": "broken-app",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "A broken app for testing REPAIR.ai - INTENTIONALLY BROKEN!",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "test": "echo 'Tests not implemented yet'"
+    },
+    "dependencies": {
+        "lodsh": "^4.17.21",
+        "expres": "^4.18.2",
+        "axois": "^1.6.0"
+    },
+    "devDependencies": {
+        "typescript": "^5.0.0"
+    }
+}

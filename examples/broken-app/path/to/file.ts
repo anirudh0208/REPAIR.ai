@@ -1,0 +1,1 @@
+Add or correct type annotations for variables, function parameters, and return types

@@ -1,0 +1,56 @@
+{
+    "name": "repair-ai",
+    "version": "1.0.0",
+    "description": "Autonomous Build & Test Recovery via Agentic Intelligence",
+    "type": "module",
+    "main": "dist/index.js",
+    "bin": {
+        "repair": "./dist/cli.js"
+    },
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "dev": "tsx watch src/index.ts",
+        "repair": "tsx src/cli.ts",
+        "demo": "tsx src/cli.ts demo",
+        "demo:advanced": "tsx src/cli.ts demo:advanced",
+        "demo:complex": "tsx src/cli.ts demo:complex",
+        "ui": "tsx src/cli.ts ui",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "typecheck": "tsc --noEmit"
+    },
+    "keywords": [
+        "ai",
+        "autonomous",
+        "build",
+        "test",
+        "recovery",
+        "agentic",
+        "mcp"
+    ],
+    "author": "REPAIR.ai Team",
+    "license": "MIT",
+    "dependencies": {
+        "@google/generative-ai": "^0.21.0",
+        "chalk": "^5.3.0",
+        "commander": "^12.1.0",
+        "dotenv": "^17.2.3",
+        "express": "^4.21.2",
+        "groq-sdk": "^0.8.0",
+        "jsonrepair": "^3.8.0",
+        "sql.js": "^1.11.0",
+        "uuid": "^11.0.4",
+        "ws": "^8.18.0",
+        "zod": "^3.24.1"
+    },
+    "devDependencies": {
+        "@types/express": "^5.0.0",
+        "@types/node": "^22.10.7",
+        "@types/uuid": "^10.0.0",
+        "@types/ws": "^8.5.13",
+        "tsx": "^4.19.2",
+        "typescript": "^5.7.3",
+        "vitest": "^2.1.8"
+    }
+}
